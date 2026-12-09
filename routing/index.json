@@ -91,7 +91,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-0/E0_N40.pmtiles",
     "bytes": 348767267,
     "date": 1793318400000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -367,7 +367,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E100_N75.pmtiles",
     "bytes": 5033027,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769776
    }
   },
   {
@@ -463,7 +463,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-6/E105_N25.pmtiles",
     "bytes": 54685667,
     "date": 1793577600000,
-    "checked": 1793648162363
+    "checked": 1796840768912
    }
   },
   {
@@ -619,7 +619,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E105_S15.pmtiles",
     "bytes": 351492,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769695
    }
   },
   {
@@ -631,7 +631,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E105_S5.pmtiles",
     "bytes": 7339749,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768631
    }
   },
   {
@@ -883,7 +883,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E10_S30.pmtiles",
     "bytes": 330932,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768631
    }
   },
   {
@@ -919,7 +919,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E110_N0.pmtiles",
     "bytes": 19428739,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -1084,10 +1084,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E110_N70.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E110_N70.pmtiles",
-    "bytes": 5965739,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-4/E110_N70.pmtiles",
+    "bytes": 5843872,
+    "date": 1796774400000,
+    "checked": 1796840769737
    }
   },
   {
@@ -1159,7 +1159,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E110_S5.pmtiles",
     "bytes": 13084880,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769695
    }
   },
   {
@@ -1207,7 +1207,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E115_N15.pmtiles",
     "bytes": 2157568,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769737
    }
   },
   {
@@ -1279,7 +1279,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E115_N45.pmtiles",
     "bytes": 6675600,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -1567,7 +1567,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E120_N5.pmtiles",
     "bytes": 21250227,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769695
    }
   },
   {
@@ -2035,7 +2035,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E130_N25.pmtiles",
     "bytes": 625453,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768912
    }
   },
   {
@@ -2059,7 +2059,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-6/E130_N35.pmtiles",
     "bytes": 16238613,
     "date": 1793577600000,
-    "checked": 1793648162363
+    "checked": 1796840769737
    }
   },
   {
@@ -2083,7 +2083,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E130_N45.pmtiles",
     "bytes": 22611180,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -2104,10 +2104,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E130_N50.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E130_N50.pmtiles",
-    "bytes": 7713543,
-    "date": 1793577600000,
-    "checked": 1793648162205
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-3/E130_N50.pmtiles",
+    "bytes": 7884077,
+    "date": 1796774400000,
+    "checked": 1796840768838
    }
   },
   {
@@ -2563,7 +2563,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E140_N30.pmtiles",
     "bytes": 831511,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768886
    }
   },
   {
@@ -2575,7 +2575,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-4/E140_N35.pmtiles",
     "bytes": 60121429,
     "date": 1793318400000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -2863,7 +2863,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E145_N5.pmtiles",
     "bytes": 305189,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -3067,7 +3067,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E150_N45.pmtiles",
     "bytes": 909302,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -3079,7 +3079,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E150_N5.pmtiles",
     "bytes": 605118,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768886
    }
   },
   {
@@ -3139,7 +3139,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E150_N75.pmtiles",
     "bytes": 297178,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -3196,10 +3196,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E150_S35.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E150_S35.pmtiles",
-    "bytes": 53083907,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-0/E150_S35.pmtiles",
+    "bytes": 54014185,
+    "date": 1796774400000,
+    "checked": 1796840768631
    }
   },
   {
@@ -3223,7 +3223,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E150_S5.pmtiles",
     "bytes": 2544791,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -3367,7 +3367,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E155_S55.pmtiles",
     "bytes": 278630,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768838
    }
   },
   {
@@ -3403,7 +3403,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E15_N15.pmtiles",
     "bytes": 2322532,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769737
    }
   },
   {
@@ -3451,7 +3451,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E15_N35.pmtiles",
     "bytes": 34879547,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769776
    }
   },
   {
@@ -3724,10 +3724,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E160_N65.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E160_N65.pmtiles",
-    "bytes": 13019718,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-7/E160_N65.pmtiles",
+    "bytes": 13182167,
+    "date": 1796774400000,
+    "checked": 1796840769695
    }
   },
   {
@@ -3751,7 +3751,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E160_S10.pmtiles",
     "bytes": 1819857,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -3892,10 +3892,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E165_N65.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E165_N65.pmtiles",
-    "bytes": 7970348,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-3/E165_N65.pmtiles",
+    "bytes": 8165121,
+    "date": 1796774400000,
+    "checked": 1796840768838
    }
   },
   {
@@ -4051,7 +4051,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E170_N5.pmtiles",
     "bytes": 616475,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769737
    }
   },
   {
@@ -4183,7 +4183,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E170_S50.pmtiles",
     "bytes": 6895810,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768886
    }
   },
   {
@@ -4351,7 +4351,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E20_N0.pmtiles",
     "bytes": 11138559,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -4519,7 +4519,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E20_N70.pmtiles",
     "bytes": 13443626,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768631
    }
   },
   {
@@ -4579,7 +4579,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E20_S25.pmtiles",
     "bytes": 5139360,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769695
    }
   },
   {
@@ -4708,10 +4708,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E25_N40.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-5/E25_N40.pmtiles",
-    "bytes": 114087143,
-    "date": 1793318400000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-3/E25_N40.pmtiles",
+    "bytes": 115686798,
+    "date": 1796774400000,
+    "checked": 1796840768838
    }
   },
   {
@@ -4939,7 +4939,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E30_N20.pmtiles",
     "bytes": 6922160,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -5191,7 +5191,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E35_N15.pmtiles",
     "bytes": 8576786,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -5743,7 +5743,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E45_N45.pmtiles",
     "bytes": 24032216,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840773788
    }
   },
   {
@@ -5863,7 +5863,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-4/E45_S25.pmtiles",
     "bytes": 32421999,
     "date": 1793318400000,
-    "checked": 1793648162205
+    "checked": 1796840769737
    }
   },
   {
@@ -5923,7 +5923,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E50_N25.pmtiles",
     "bytes": 23614634,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768631
    }
   },
   {
@@ -6331,7 +6331,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E5_N0.pmtiles",
     "bytes": 17159265,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -6484,10 +6484,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E5_S5.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E5_S5.pmtiles",
-    "bytes": 2290837,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-2/E5_S5.pmtiles",
+    "bytes": 2313799,
+    "date": 1796774400000,
+    "checked": 1796840768886
    }
   },
   {
@@ -6583,7 +6583,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E60_N55.pmtiles",
     "bytes": 76760096,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -6871,7 +6871,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E70_N20.pmtiles",
     "bytes": 46514112,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -7300,10 +7300,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E80_N10.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E80_N10.pmtiles",
-    "bytes": 7224029,
-    "date": 1793577600000,
-    "checked": 1793648162205
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-7/E80_N10.pmtiles",
+    "bytes": 7429438,
+    "date": 1796774400000,
+    "checked": 1796840769695
    }
   },
   {
@@ -7327,7 +7327,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E80_N20.pmtiles",
     "bytes": 42157084,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769776
    }
   },
   {
@@ -7351,7 +7351,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E80_N30.pmtiles",
     "bytes": 8779436,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768886
    }
   },
   {
@@ -7471,7 +7471,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E80_N75.pmtiles",
     "bytes": 532642,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768886
    }
   },
   {
@@ -7792,10 +7792,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/E90_N70.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E90_N70.pmtiles",
-    "bytes": 6545163,
-    "date": 1793577600000,
-    "checked": 1793648162205
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-5/E90_N70.pmtiles",
+    "bytes": 6700115,
+    "date": 1796774400000,
+    "checked": 1796840768912
    }
   },
   {
@@ -7903,7 +7903,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E95_N30.pmtiles",
     "bytes": 14792336,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840773788
    }
   },
   {
@@ -7951,7 +7951,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E95_N5.pmtiles",
     "bytes": 16597137,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768838
    }
   },
   {
@@ -8215,7 +8215,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W100_N60.pmtiles",
     "bytes": 83694089,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768886
    }
   },
   {
@@ -8251,7 +8251,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W100_N75.pmtiles",
     "bytes": 12250944,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769695
    }
   },
   {
@@ -8263,7 +8263,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W105_N15.pmtiles",
     "bytes": 21591466,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -8515,7 +8515,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W10_N5.pmtiles",
     "bytes": 25925853,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768886
    }
   },
   {
@@ -8755,7 +8755,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W110_N70.pmtiles",
     "bytes": 41972313,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769737
    }
   },
   {
@@ -8803,7 +8803,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W115_N20.pmtiles",
     "bytes": 2112477,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -8863,7 +8863,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W115_N45.pmtiles",
     "bytes": 38933966,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -8911,7 +8911,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W115_N65.pmtiles",
     "bytes": 59361597,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -9028,10 +9028,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-1/W120_N65.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W120_N65.pmtiles",
-    "bytes": 29875293,
-    "date": 1793577600000,
-    "checked": 1793648162205
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-0/W120_N65.pmtiles",
+    "bytes": 30404061,
+    "date": 1796774400000,
+    "checked": 1796840768631
    }
   },
   {
@@ -9163,7 +9163,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W125_N70.pmtiles",
     "bytes": 31341577,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769776
    }
   },
   {
@@ -9511,7 +9511,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W145_S30.pmtiles",
     "bytes": 251527,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -9607,7 +9607,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W150_S30.pmtiles",
     "bytes": 265728,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769695
    }
   },
   {
@@ -9727,7 +9727,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W15_N15.pmtiles",
     "bytes": 9390850,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -9787,7 +9787,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W15_N60.pmtiles",
     "bytes": 2132506,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -9931,7 +9931,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W160_N70.pmtiles",
     "bytes": 2731386,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768886
    }
   },
   {
@@ -10075,7 +10075,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W165_N60.pmtiles",
     "bytes": 37535173,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -10171,7 +10171,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W170_N20.pmtiles",
     "bytes": 243447,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769737
    }
   },
   {
@@ -10519,7 +10519,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W180_S85.pmtiles",
     "bytes": 517169,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769737
    }
   },
   {
@@ -10651,7 +10651,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W25_N10.pmtiles",
     "bytes": 1061251,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769737
    }
   },
   {
@@ -11011,7 +11011,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W45_N55.pmtiles",
     "bytes": 891593,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768631
    }
   },
   {
@@ -11083,7 +11083,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-7/W45_S20.pmtiles",
     "bytes": 55067946,
     "date": 1793318400000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -11215,7 +11215,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W50_S20.pmtiles",
     "bytes": 43874790,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768886
    }
   },
   {
@@ -11347,7 +11347,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W55_N80.pmtiles",
     "bytes": 927946,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840769695
    }
   },
   {
@@ -11443,7 +11443,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W55_S5.pmtiles",
     "bytes": 9359290,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768912
    }
   },
   {
@@ -11491,7 +11491,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W5_N20.pmtiles",
     "bytes": 729408,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -11527,7 +11527,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-2/W5_N35.pmtiles",
     "bytes": 146425555,
     "date": 1793318400000,
-    "checked": 1793648162363
+    "checked": 1796840769695
    }
   },
   {
@@ -11791,7 +11791,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-6/W60_S30.pmtiles",
     "bytes": 41325286,
     "date": 1793577600000,
-    "checked": 1793648162363
+    "checked": 1796840769776
    }
   },
   {
@@ -11827,7 +11827,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W60_S5.pmtiles",
     "bytes": 11361700,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768886
    }
   },
   {
@@ -11863,7 +11863,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W65_N0.pmtiles",
     "bytes": 9617168,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840773788
    }
   },
   {
@@ -11932,10 +11932,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-2/W65_N5.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W65_N5.pmtiles",
-    "bytes": 17351923,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-1/W65_N5.pmtiles",
+    "bytes": 17539572,
+    "date": 1796774400000,
+    "checked": 1796840773788
    }
   },
   {
@@ -12172,10 +12172,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-2/W70_N10.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W70_N10.pmtiles",
-    "bytes": 14815251,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-4/W70_N10.pmtiles",
+    "bytes": 15015852,
+    "date": 1796774400000,
+    "checked": 1796840769737
    }
   },
   {
@@ -12235,7 +12235,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W70_N50.pmtiles",
     "bytes": 60052415,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840768838
    }
   },
   {
@@ -12247,7 +12247,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W70_N55.pmtiles",
     "bytes": 64559880,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768912
    }
   },
   {
@@ -12520,10 +12520,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-2/W75_N35.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W75_N35.pmtiles",
-    "bytes": 14553048,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-2/W75_N35.pmtiles",
+    "bytes": 14855468,
+    "date": 1796774400000,
+    "checked": 1796840768886
    }
   },
   {
@@ -12547,7 +12547,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-7/W75_N45.pmtiles",
     "bytes": 149482870,
     "date": 1793318400000,
-    "checked": 1793648162205
+    "checked": 1796840769737
    }
   },
   {
@@ -12619,7 +12619,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W75_N70.pmtiles",
     "bytes": 8490007,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   },
   {
@@ -12736,10 +12736,10 @@
    "date": 1796169780000,
    "url": "https://github.com/eried/eucplanet-maps/releases/download/routing-20261203-2/W75_S45.rd5",
    "map": {
-    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W75_S45.pmtiles",
-    "bytes": 27732079,
-    "date": 1793577600000,
-    "checked": 1793648162360
+    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261209-7/W75_S45.pmtiles",
+    "bytes": 28109769,
+    "date": 1796774400000,
+    "checked": 1796840769695
    }
   },
   {
@@ -12847,7 +12847,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W80_N25.pmtiles",
     "bytes": 6190306,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840773788
    }
   },
   {
@@ -13159,7 +13159,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-1/W85_N40.pmtiles",
     "bytes": 187690961,
     "date": 1793318400000,
-    "checked": 1793648162360
+    "checked": 1796840769695
    }
   },
   {
@@ -13291,7 +13291,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W85_S35.pmtiles",
     "bytes": 272382,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840773788
    }
   },
   {
@@ -13495,7 +13495,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W90_N75.pmtiles",
     "bytes": 13442399,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768912
    }
   },
   {
@@ -13519,7 +13519,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W90_S5.pmtiles",
     "bytes": 367434,
     "date": 1793577600000,
-    "checked": 1793648162205
+    "checked": 1796840768838
    }
   },
   {
@@ -13603,7 +13603,7 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-3/W95_N35.pmtiles",
     "bytes": 116398606,
     "date": 1793318400000,
-    "checked": 1793648162205
+    "checked": 1796840773788
    }
   },
   {
@@ -13711,44 +13711,12 @@
     "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W95_S5.pmtiles",
     "bytes": 734854,
     "date": 1793577600000,
-    "checked": 1793648162360
+    "checked": 1796840769776
    }
   }
  ],
  "maps_license": "Map data (c) OpenStreetMap contributors, ODbL 1.0. Vector tiles by Protomaps.",
  "maps_retired": [
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-10/E70_N40.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-1/W130_N60.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-10/E60_N35.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-1/E125_N65.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-10/W5_N25.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-10/E160_N55.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-1/E140_N65.pmtiles",
-   "since": 1795620119904
-  },
-  {
-   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-1/W100_N55.pmtiles",
-   "since": 1795620119904
-  },
   {
    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-5/E120_N40.pmtiles",
    "since": 1796272653716
@@ -13792,6 +13760,62 @@
   {
    "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-5/E65_N35.pmtiles",
    "since": 1796272653716
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E90_N70.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E130_N50.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261030-5/E25_N40.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E165_N65.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W65_N5.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E5_S5.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W75_N35.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E110_N70.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W70_N10.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/W120_N65.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E150_S35.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-8/E80_N10.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/W75_S45.pmtiles",
+   "since": 1796841524504
+  },
+  {
+   "url": "https://github.com/eried/eucplanet-maps/releases/download/map-20261102-17/E160_N65.pmtiles",
+   "since": 1796841524504
   }
  ]
 }
